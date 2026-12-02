@@ -99,9 +99,8 @@ Code is cleanly structured for extension into multi-asset or sectoral portfolios
 
 
 👤 Author
-Amit Sharma
-M.Sc. Mathematics | Delhi Technological University (DTU)
- Placement Coordinator
+Nishant Kajla
+Btech CSE-AI | Dr. A.P.J Abdul Kalam Technical University
 
 📧 Feel free to reach out for research roles, internships, or quantitative finance opportunities.
 🔗 Connect with me on LinkedIn 
